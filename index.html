@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <title>Le Catering</title>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <link rel="stylesheet" href="style.css">
+    <style>
+      body {font-family: "Times New Roman", Georgia, Serif;}
+      h1, h2, h3, h4, h5, h6 {
+        font-family: "Playfair Display";
+        letter-spacing: 5px;
+      }
+      body {background-color: #e9f8fd;}
+    </style>
+  </head>
+  <body>
+
+  <!-- Navbar (sit on top) -->
+  <div class="w3-top">
+    <div class="w3-bar w3-white w3-padding w3-card" style="letter-spacing:4px;">
+      <a href="#home" class="w3-bar-item w3-button">Le Catering</a>
+      <!-- Right-sided navbar links. Hide them on small screens -->
+      <div class="w3-right w3-hide-small">
+        <a href="#about" class="w3-bar-item w3-button">Over</a>
+        <a href="#menu" class="w3-bar-item w3-button">Menu</a>
+        <a href="#contact" class="w3-bar-item w3-button">Contact</a>
+      </div>
+    </div>
+  </div>
+
+  <!-- Header -->
+   <audio id="hamburger" src="sound/Hamburger Meme Sound Effect.mp3" preload="auto"></audio>
+  <header class="w3-display-container w3-content w3-wide" style="max-width:1600px;min-width:500px" id="home">
+    <button type="button" onclick="playSound()" style="border:none; background:none; cursor:pointer;">
+    <img class="w3-image" src="img/hamburger.jpg" alt="Hamburger Catering" width="1600" height="800">
+    </button>
+    <div class="w3-display-bottomleft w3-padding-large w3-opacity">
+      <h1 class="w3-xxlarge">Le Catering</h1>
+    </div>
+    <script>
+  function playSound() {
+    var audio = document.getElementById("hamburger");
+    audio.play();
+  }
+  </script>
+  </header>
+
+  <!-- Page content -->
+  <div class="w3-content" style="max-width:1100px">
+    <!-- About Section -->
+    <div class="w3-row w3-padding-64" id="about">
+      <div class="w3-col m6 w3-padding-large w3-hide-small">
+      <img src="img/tablesetting2.jpg" class="w3-round w3-image w3-opacity-min" alt="Table Setting" width="600" height="750">
+      </div>
+
+      <div class="w3-col m6 w3-padding-large">
+        <h1 class="w3-center">Over Le Catering</h1><br>
+        <h5 class="w3-center">Sinds 2020</h5>
+        <p class="w3-large">
+          Onze cateringservice is ontstaan vanuit een passie voor goed eten en gastvrijheid. Wat begon als een kleinschalig initiatief is uitgegroeid tot een betrouwbare partner voor zowel particuliere als zakelijke evenementen. Of het nu gaat om een lunch, borrel of uitgebreid diner, wij zorgen voor een smaakvolle en zorgeloze ervaring. Wij werken uitsluitend met <span class="w3-tag w3-light-grey">verse</span> en lokale ingrediënten.
+        </p>
+        <p class="w3-large w3-text-grey w3-hide-medium">
+          Ons team bestaat uit enthousiaste koks en gastvrije medewerkers die oog hebben voor detail. Wij denken graag met je mee om een menu samen te stellen dat past bij jouw wensen en gelegenheid. Kwaliteit, flexibiliteit en persoonlijke aandacht staan bij ons centraal.
+        </p>
+      </div>
+    </div>
+    <hr>
+    
+    <!-- Menu Section -->
+    <div class="w3-row w3-padding-64" id="menu">
+      <div class="w3-col l6 w3-padding-large">
+        <h1 class="w3-center">Ons Menu</h1><br>
+        
+        <h4>Rustiek Boerenbrood met Kruidenboter</h4>
+        <p class="w3-text-grey">Vers gebakken boerenbrood geserveerd met huisgemaakte kruidenboter en zeezout €5.90</p><br>
+      
+        <h4>Yoghurt Bowl met Honing en Rood Fruit</h4>
+        <p class="w3-text-grey">Romige yoghurt met honing, aardbeien, blauwe bessen en krokante granola €7.40</p><br>
+      
+        <h4>Warme Brioche met Karamelappel</h4>
+        <p class="w3-text-grey">Zachte brioche met warme appel, kaneel en een vleugje gezouten karamel €8.20</p><br>
+      
+        <h4>Omelet met Spinazie en Geitenkaas</h4>
+        <p class="w3-text-grey">Luchtige omelet met verse spinazie, romige geitenkaas en geroosterde tomaatjes €8.70</p><br>
+      
+        <h4>Pannenkoek met Peer en Walnoot</h4>
+        <p class="w3-text-grey">Goudbruin gebakken pannenkoek met peer, walnoten en ahornsiroop €9.10</p>
+      </div>
+    </div>
+      
+      <div class="w3-col l6 w3-padding-large">
+          <img src="img/tablesetting3.jpg" class="w3-round w3-image w3-opacity-min" alt="Menu" style="width:100%">
+      </div>
+    </div>
+
+    <hr>
+
+    <!-- Contact Section -->
+    <div class="w3-container w3-padding-64" id="contact">
+    <h1>Contact</h1><br>
+    <p>
+      Wij bieden complete catering voor elke gelegenheid, groot of klein. We luisteren naar jouw wensen en zorgen voor gerechten die zowel qua smaak als presentatie indruk maken. Neem gerust contact met ons op.
+    </p>
+    <p class="w3-text-blue-grey w3-large">
+      <b>Catering Service, Dorpsstraat 12, 1621 AA Hoorn</b>
+    </p>
+    <p>
+      Je kunt ons bereiken via telefoon <a href="tel:0229-123456">0229-123456</a> of per e-mail <a href="mailto:info@cateringservice.io">info@cateringservice.io</a>, of stuur ons een bericht via onderstaand formulier:
+    </p>
+    <form target="_blank">
+      <p>
+        <input class="w3-input w3-padding-16" type="text" placeholder="Naam" required name="Name">
+      </p>
+      <p>
+        <input class="w3-input w3-padding-16" type="number" placeholder="Aantal personen" required name="People">
+      </p>
+      <p>
+        <input class="w3-input w3-padding-16" type="datetime-local" placeholder="Datum en tijd" required name="date">
+      </p>
+      <p>
+        <input class="w3-input w3-padding-16" type="text" placeholder="Bericht / speciale wensen" required name="Message">
+      </p>
+      <p>
+        <button class="w3-button w3-light-grey w3-section" type="submit">RESERVEREN</button>
+      </p>
+    </form>
+  </div>
+    
+  <!-- End page content -->
+  </div>
+
+  <!-- Footer -->
+  <footer class="w3-center w3-light-grey w3-padding-32">
+    <p>Designed by : ??????</p>
+  </footer>
+  </body>
+</html>
